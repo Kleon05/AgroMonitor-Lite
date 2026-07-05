@@ -1,0 +1,225 @@
+/* ==========================================================
+   AgroMonitor Lite
+========================================================== */
+
+:root{
+
+    --verde-principal:#2E7D32;
+    --verde-secundario:#43A047;
+    --verde-claro:#E8F5E9;
+
+    --gris-fondo:#F5F7FA;
+    --gris-texto:#555;
+    --blanco:#FFFFFF;
+
+    --sombra:0 8px 25px rgba(0,0,0,.12);
+
+    --radio:15px;
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    background:var(--gris-fondo);
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+    color:#333;
+
+}
+
+/*=========================
+  LOGIN
+=========================*/
+
+.card-custom{
+
+    border:none;
+    border-radius:var(--radio);
+    box-shadow:var(--sombra);
+
+}
+
+.titulo{
+
+    color:var(--verde-principal);
+    font-weight:bold;
+
+}
+
+.btn-agro{
+
+    background:var(--verde-principal);
+    color:white;
+    border:none;
+
+}
+
+.btn-agro:hover{
+
+    background:var(--verde-secundario);
+    color:white;
+
+}
+
+/*=========================
+  SIDEBAR
+=========================*/
+
+.sidebar{
+
+    width:250px;
+    min-height:100vh;
+    background:var(--verde-principal);
+    color:white;
+
+}
+
+.sidebar h4{
+
+    font-weight:bold;
+    margin-bottom:25px;
+
+}
+
+.sidebar a{
+
+    color:white;
+    text-decoration:none;
+    display:block;
+    padding:12px 15px;
+    border-radius:10px;
+    margin-bottom:8px;
+    transition:.3s;
+
+}
+
+.sidebar a:hover{
+
+    background:rgba(255,255,255,.15);
+
+}
+
+.sidebar hr{
+
+    border-color:rgba(255,255,255,.3);
+
+}
+
+/*=========================
+  CONTENIDO
+=========================*/
+
+.main-content{
+
+    background:var(--gris-fondo);
+    min-height:100vh;
+
+}
+
+.card-dashboard{
+
+    border:none;
+    border-radius:15px;
+    box-shadow:var(--sombra);
+
+}
+
+.card-dashboard .card-header{
+
+    background:white;
+    font-weight:bold;
+    border-bottom:1px solid #eee;
+
+}
+
+/*=========================
+  TABLAS
+=========================*/
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table thead{
+
+    background:#E8F5E9;
+
+}
+
+.table-hover tbody tr:hover{
+
+    background:#f8f9fa;
+
+}
+
+/*=========================
+  BADGES
+=========================*/
+
+.badge{
+
+    font-size:.85rem;
+    padding:8px 10px;
+
+}
+
+/*=========================
+  FORMULARIOS
+=========================*/
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:var(--verde-principal);
+    box-shadow:0 0 0 .2rem rgba(46,125,50,.15);
+
+}
+
+/*=========================
+  FOOTER
+=========================*/
+
+footer{
+
+    color:#777;
+    font-size:.9rem;
+    margin-top:40px;
+    padding-bottom:20px;
+
+}
+
+/*=========================
+  RESPONSIVE
+=========================*/
+
+@media(max-width:768px){
+
+.sidebar{
+
+    min-height:auto;
+
+}
+
+.main-content{
+
+    padding-top:20px;
+
+}
+
+}   
